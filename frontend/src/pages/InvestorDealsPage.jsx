@@ -69,7 +69,7 @@ export default function InvestorDealsPage() {
           </div>
         ) : (
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            {deals.map(deal => (
+            {filtered.map(deal => (
               <div className="group bg-white rounded-2xl border border-line shadow-sm hover:shadow-xl hover:border-brass/30 flex flex-col overflow-hidden transition-all duration-300 hover:-translate-y-2 cursor-pointer" key={deal.id}>
                 <div className="h-56 w-full overflow-hidden relative" onClick={() => setSelectedDeal(deal)}>
                   <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent z-10"></div>
